@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Causal Switching Dilations of Scalar-Field Channels (PC-10696)"
+message: "If you use this work, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: "University of Hong Kong"
+repository-code: "https://github.com/bochencs/pc10696-causal-switching-dilations-scalar-channels"
+license: MIT
+date-released: "2026-12-26"
